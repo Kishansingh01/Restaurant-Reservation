@@ -8,7 +8,7 @@ import './App.css'
 const App = () => {
   return (
     <>
-      <Router>
+<Router>
         <Routes>
           <Route path='/' element={<Home/>}/>
           <Route path='/success' element={<Success/>}/>
@@ -21,3 +21,4 @@ const App = () => {
 }
 
 export default App
+      
